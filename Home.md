@@ -4,3 +4,4 @@ Welcome to the wiki!
 
 **Examples**
 * [Commenting System](https://github.com/codrasil/closurable/blob/master/docs/examples/Commenting%20System.md)
+* [Navigation Menu](https://github.com/codrasil/closurable/blob/master/docs/examples/Navigation%20Menus.md)
